@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos de datos locales y salidas grandes
+data/pdf/*
+data/images/*
+!data/pdf/.gitkeep
+!data/images/.gitkeep
+
+output/*
+!output/.gitkeep
